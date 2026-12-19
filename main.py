@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "I didn't vanish; I got promoted to hallway coat stand, where nobody yanks me inside out or stuffs me headfirst into a dripping tote bag."
+LINE = "I didn't vanish, I got promoted to hallway coat stand: same hook, no wind up my skirt, and nobody stuffs me headfirst into a dripping tote."
 
 
 def main() -> None:
